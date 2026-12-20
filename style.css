@@ -1,0 +1,139 @@
+:root {
+    --rose: #d98a9b;
+    --green: #6b8f71;
+    --brown: #4a3228;
+    --cream: #fff7f0;
+}
+
+body {
+    background: var(--cream);
+    color: var(--brown);
+}
+
+.site-header {
+    background: var(--brown);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: #fff;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: var(--rose) !important;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    height: 520px;
+    object-fit: cover;
+}
+
+.hero-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, .6);
+}
+
+.btn-cake {
+    background: var(--rose);
+    color: #fff;
+    font-weight: 600;
+    border: 0;
+}
+
+.btn-cake:hover {
+    background: var(--green);
+    color: #fff;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.price {
+    color: var(--green);
+    font-weight: 700;
+}
+
+.bg-soft {
+    background: #f6e3e7;
+}
+
+.feature i {
+    color: var(--green);
+}
+
+.review {
+    max-width: 700px;
+    padding: 2rem 3rem;
+}
+
+.review i {
+    color: var(--rose);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: var(--brown);
+    border-radius: 50%;
+    background-size: 55%;
+}
+
+.page-title {
+    background: #f6e3e7;
+    padding: 60px 15px;
+    border-bottom: 3px solid var(--rose);
+}
+
+.box {
+    background: #fff;
+    padding: 1.5rem;
+    border-left: 6px solid var(--rose);
+    border-radius: 1rem;
+    box-shadow: 0 .25rem .5rem rgba(0, 0, 0, .08);
+}
+
+.map-box {
+    height: 320px;
+    border-radius: .5rem;
+    overflow: hidden;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.site-footer {
+    background: var(--brown);
+    color: #fff;
+}
+
+.site-footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--rose);
+}
+
+@media (max-width: 576px) {
+    .hero img {
+        height: 360px;
+    }
+
+    .review {
+        padding: 1rem;
+    }
+}
